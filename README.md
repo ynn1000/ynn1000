@@ -1,24 +1,26 @@
 <h1 align="center">Hey, I'm Yan 👋</h1>
 
 <p align="center">
-  Fullstack developer & AppSec enthusiast
+  <b>Computer Science student | Full-Stack Development | Application Security</b>
 </p>
 
 <p align="center">
-  I like building things, breaking things, and figuring out why they break.
+  I enjoy building things, understanding how they work, and figuring out how to make them better (or break them).
 </p>
 
 ---
 
 ### About me
 
-- 🎓 Computer Science student
-- 💻 Currently building with **Spring, React and PostgreSQL**
-- 🔐 Interested in **Web Security, AppSec and Pentesting**
-- ☕ I prefer Java and Spring 🍃
-- 🧪 Currently learning more about **backend architecture, testing and security**
+- 🎓 Computer Science student.
+- 💻 Interested in building full-stack applications and backend systems.
+- 🔐 Passionate about **Web Security, Application Security and Pentesting**.
+- ☕ Particularly interested in Java and the Spring ecosystem.
+- 🧪 Exploring **System Design, Cloud Computing and Offensive Security**.
 
-### Tools and technologies i'm comfortable with
+---
+
+### Tools and technologies
 
 **Backend**
 
@@ -50,7 +52,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg" width="40">
 </p>
 
-**Misc**
+**Other tools and technologies**
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="50">
@@ -61,18 +63,16 @@
   <img src="https://github.com/user-attachments/assets/36ea5653-b0ea-4700-ba04-dab53fc04c0e" width="50"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="40"/>
 </p>
-  
+
 ---
 
 ### Currently learning
 
-- 🌐 **Web networking & Protocols** — Deepening my knowledge of web protocols and network analysis using Wireshark and Nmap
-- 🐳 **Docker & containerization** — Learning how to build isolated and standardized environments
-- 🧪 **Offensive security** — SQL Injection, XSS, JWT attacks, Path Traversal and more
-- 🏴‍☠️ **Hands-on practice** — PortSwigger Web Security Academy labs & Hack The Box virtual machines
-- 🔎 **Real-world reconnaissance** — Practicing asset discovery, enumeration and attack surface analysis on authorized bug bounty targets
-- 🐚 **Bash scripting** — Studying shell scripting, Linux automation and developing practical tools
-- 🤖 **GLaDOS** — Developing a personal assistant project focused on automation and system interaction
-- 📄 **Undergraduate Research Project** — Developing a Spring Boot application for Excel spreadsheet manipulation and report generation using Apache POI
-   
+- 🔐 **Offensive Security** — SQL Injection, XSS, JWT attacks, Path Traversal and other web vulnerabilities.
+- 🏴‍☠️ **Hands-on Security Practice** — PortSwigger labs and Hack The Box machines.
+- 🐚 **Bash Scripting** — Shell scripting, Linux automation and developing practical command-line tools.
+- ☁️ **Cloud Computing** — Exploring Microsoft Azure and cloud infrastructure.
+- 🏗️ **System Design** — Studying software architecture, scalability and backend design.
+- 📄 **Undergraduate Research** — Developing a Spring Boot application for Excel spreadsheet manipulation and report generation using Apache POI.
 
+---
