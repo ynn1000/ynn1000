@@ -74,5 +74,3 @@
 - ☁️ **Cloud Computing** — Exploring Microsoft Azure and cloud infrastructure.
 - 🏗️ **System Design** — Studying software architecture, scalability and backend design.
 - 📄 **Undergraduate Research** — Developing a Spring Boot application for Excel spreadsheet manipulation and report generation using Apache POI.
-
----
